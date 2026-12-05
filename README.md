@@ -18,7 +18,7 @@ The application is primarily designed for Windows 11. Windows 10 support may var
 
 The current version listed in the update manifest is **0.3.11 (beta)**.
 
-- [GitHub releases](https://github.com/krsql/workspace/releases)
+- [GitHub releases](https://github.com/KristinaVin7/workspace/releases)
 - [Beta executable](https://github.com/krsql/workspace/releases/download/beta/KRSQ.Workspace.exe)
 
 Download the available Windows build from the release assets. The update manifest, [`update.json`](update.json), contains the version, download URL and SHA-256 checksum.
@@ -35,4 +35,4 @@ KRSQ Workspace is a personal project and is still in development. The public rep
 
 ## Feedback
 
-If you encounter a bug or have an idea for a useful feature, feel free to [open an issue](https://github.com/krsql/workspace/issues). Please include your Windows version and a short description of the problem. Remove any personal information, credentials or sensitive logs before posting.
+If you encounter a bug or have an idea for a useful feature, feel free to [open an issue](https://github.com/KristinaVin7/workspace/issues). Please include your Windows version and a short description of the problem. Remove any personal information, credentials or sensitive logs before posting.
